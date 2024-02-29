@@ -158,7 +158,7 @@ def score(training_data_frame, schema={}):
         prediction_vector = np.array(
             [value[predict_col_index] for value in score_predictions.get("values")])
 
-        training_data_frame =training_data_frame.assign( **{prediction_column_name: prediction_vector, probability_column_name:          probability_array.tolist()})
+        training_data_frame =training_data_frame.assign( **{prediction_column_name: prediction_vector, probability_column_name: probability_array.tolist()})
         return training_data_frame
         
     except Exception as ex:
