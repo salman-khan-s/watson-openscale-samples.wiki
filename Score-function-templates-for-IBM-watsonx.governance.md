@@ -149,11 +149,6 @@ def score(training_data_frame, schema={}):
         if prob_col_index < 0 or predict_col_index < 0:
             raise Exception(
                 "Missing prediction/probability column in the scoring response")
-    
-        probability_array = np.array([value[prob_col_index]
-                                     for value in score_predictions.get("values")])
-        prediction_vector = np.array(
-            [value[predict_col_index] for value in score_predictions.get("values")])
 
         import numpy as np
         import pandas as pd
